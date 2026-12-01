@@ -216,8 +216,11 @@
       "consolidate-to-pdf:Consolidate vault to PDF": false
     }
   },
-  "active": "1beeea92833f85df",
+  "active": "63419fa6874e4ed6",
   "lastOpenFiles": [
+    "4. Machine Learning - Learning/Images/focal_loss_gamma.png",
+    "4. Machine Learning - Learning/Images/focal_loss.png",
+    "4. Machine Learning - Learning/Images/focal_loss.png",
     "5. Machine Learning - Particle Transformer/4.7 Loss functions.md",
     "4. Machine Learning - Learning/4.7 Loss functions.md",
     "5. Machine Learning - Particle Transformer/4.6 Softmax.md",
@@ -240,8 +243,6 @@
     "5. Machine Learning - Particle Transformer/4.4 Multi-layer perceptron.md",
     "4. Machine Learning - Learning/4.3 Attention.md",
     "1. Literature/1.3 Jet Clustering Algorithms.md",
-    "4. Machine Learning - Learning/Images/attention_eqn.png",
-    "4. Machine Learning - Learning/Images/attention_head.png",
     "4. Machine Learning - Learning/4.2 Embedding.md",
     "2. Software/2.1 Terminal commands.md",
     "4. Machine Learning - Learning/4.1 Foundations.md",
