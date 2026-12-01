@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "5. Machine Learning - Particle Transformer/4.5 Classification.md",
+                "file": "5. Machine Learning - Particle Transformer/4.1 Foundations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4.5 Classification"
+              "title": "4.1 Foundations"
             }
           }
         ],
@@ -218,11 +218,11 @@
   },
   "active": "1beeea92833f85df",
   "lastOpenFiles": [
+    "5. Machine Learning - Particle Transformer/4.5 Classification.md",
     "5. Machine Learning - Particle Transformer/4.6 Softmax.md",
     "4. Machine Learning - Learning/4.6 Softmax.md",
     "4. Machine Learning - Learning/4.7 Cross-entropy.md",
     "5. Machine Learning - Particle Transformer/4.7 Cross-entropy.md",
-    "5. Machine Learning - Particle Transformer/4.5 Classification.md",
     "5. Machine Learning - Particle Transformer/Images/Parameter.png",
     "5. Machine Learning - Particle Transformer/Images/ParT_Attention_Classification.png",
     "4. Machine Learning - Learning/4.5 Classification.md",
