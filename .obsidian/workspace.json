@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Machine Learning - Learning/4.7 Loss functions.md",
+                "file": "5. Machine Learning - Particle Transformer/4.5 Classification.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4.7 Loss functions"
+              "title": "4.5 Classification"
             }
           }
         ],
@@ -216,18 +216,18 @@
       "consolidate-to-pdf:Consolidate vault to PDF": false
     }
   },
-  "active": "63419fa6874e4ed6",
+  "active": "1beeea92833f85df",
   "lastOpenFiles": [
+    "4. Machine Learning - Learning/4.7 Loss functions.md",
+    "5. Machine Learning - Particle Transformer/4.7 Loss functions.md",
+    "5. Machine Learning - Particle Transformer/4.3 Attention.md",
+    "5. Machine Learning - Particle Transformer/4.5 Classification.md",
     "4. Machine Learning - Learning/Images/focal_loss_gamma.png",
     "4. Machine Learning - Learning/Images/focal_loss.png",
     "4. Machine Learning - Learning/Images/focal_loss.png",
-    "5. Machine Learning - Particle Transformer/4.7 Loss functions.md",
-    "4. Machine Learning - Learning/4.7 Loss functions.md",
     "5. Machine Learning - Particle Transformer/4.6 Softmax.md",
     "4. Machine Learning - Learning/4.6 Softmax.md",
     "4. Machine Learning - Learning/4.5 Classification.md",
-    "5. Machine Learning - Particle Transformer/4.5 Classification.md",
-    "5. Machine Learning - Particle Transformer/4.3 Attention.md",
     "5. Machine Learning - Particle Transformer/4.1 Foundations.md",
     "5. Machine Learning - Particle Transformer/Images/Parameter.png",
     "5. Machine Learning - Particle Transformer/Images/ParT_Attention_Classification.png",
@@ -238,7 +238,6 @@
     "5. Machine Learning - Particle Transformer/4.2 Embedding.md",
     "5. Machine Learning - Particle Transformer/Images/{0644BC20-F24D-47FA-B475-6C12BABD63EB}.png",
     "5. Machine Learning - Particle Transformer/Images/ParT_Attention_Block.png",
-    "5. Machine Learning - Particle Transformer/Images/ParT_architecture.png",
     "4. Machine Learning - Learning/4.4 Multi-layer perceptron.md",
     "5. Machine Learning - Particle Transformer/4.4 Multi-layer perceptron.md",
     "4. Machine Learning - Learning/4.3 Attention.md",
