@@ -35,7 +35,8 @@
               "title": "2.4 Delphes"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -215,10 +216,10 @@
       "consolidate-to-pdf:Consolidate vault to PDF": false
     }
   },
-  "active": "65919ef9609d64f3",
+  "active": "1beeea92833f85df",
   "lastOpenFiles": [
-    "2. Software/2.4 Delphes.md",
     "2. Software/2.1 Terminal commands.md",
+    "2. Software/2.4 Delphes.md",
     "4. Machine Learning - Learning/4.5 Classification.md",
     "6. Machine Learning - Doing/5.5 Training my own model.md",
     "6. Machine Learning - Doing/5.1 Overview.md",
