@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "7. Machine Learning - Optimisation/7.1 Plan.md",
+                "file": "7. Machine Learning - Optimisation/7.4 Additional Implementation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "7.1 Plan"
+              "title": "7.4 Additional Implementation"
             }
           }
         ],
@@ -218,8 +218,12 @@
   },
   "active": "1beeea92833f85df",
   "lastOpenFiles": [
+    "7. Machine Learning - Optimisation/7.3 Hyperparameters.md",
+    "7. Machine Learning - Optimisation/7.2 Architecture.md",
+    "7. Machine Learning - Optimisation/7.1 Benchmark.md",
     "4. Machine Learning - Learning/4.3 Attention.md",
     "7. Machine Learning - Optimisation/7.1 Plan.md",
+    "7. Machine Learning - Optimisation/7.4 Additional Implementation.md",
     "4. Machine Learning - Learning/4.2 Embedding.md",
     "4. Machine Learning - Learning/4.1 Foundations.md",
     "6. Machine Learning - Pipeline/5.5 Training my own model.md",
@@ -246,15 +250,11 @@
     "5. Machine Learning - Particle Transformer/4.1 Foundations.md",
     "5. Machine Learning - Particle Transformer/Images/Parameter.png",
     "5. Machine Learning - Particle Transformer/Images/ParT_Attention_Classification.png",
-    "1. Literature/1.2 Strange Tagging Algorithms.md",
     "4. Machine Learning - Learning/Images/cait_architecture.png",
     "5. Machine Learning - Particle Transformer/Images/ParT_Classification_Block.png",
     "5. Machine Learning - Particle Transformer/Images/BatchNorm1d.png",
     "5. Machine Learning - Particle Transformer/Images/{0644BC20-F24D-47FA-B475-6C12BABD63EB}.png",
     "5. Machine Learning - Particle Transformer/Images/ParT_Attention_Block.png",
-    "4. Machine Learning - Learning/4.4 Multi-layer perceptron.md",
-    "5. Machine Learning - Particle Transformer/4.4 Multi-layer perceptron.md",
-    "1. Literature/1.3 Jet Clustering Algorithms.md",
     "5. Machine Learning - Particle Transformer/Images",
     "5. Machine Learning - Particle Transformer",
     "4. Machine Learning - Learning/Images",
